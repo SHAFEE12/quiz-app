@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Quiz App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+      <section class="quiz-card" id="quiz" aria-live="polite">
+        <div class="quiz-header">
+          <div>
+            <p class="meta-label">Interactive Quiz</p>
+            <h1>Test your knowledge</h1>
+          </div>
+        <div class="status-panel">
+          <div class="status-item">
+            <span class="status-label">Score</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="status-item">
+            <span class="status-label">Time left</span>
+            <strong id="timer">15s</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="progress-bar-wrapper" aria-label="Quiz progress">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+
+      <div class="question-card" id="questionCard">
+        <div class="question-meta">
+          <span id="questionNumber">Question 1 of 5</span>
+          <p id="questionText">Loading question...</p>
+        </div>
+
+        <ul class="options-list" id="optionsList"></ul>
+
+        <div class="feedback" id="feedback" aria-live="assertive"></div>
+
+        <button class="btn btn-primary btn-next" id="nextButton" disabled>Next Question</button>
+      </div>
+    </section>
+
+    <section class="result-panel hidden" id="resultPanel">
+      <div class="result-card">
+        <div class="result-badge">Quiz Complete</div>
+        <h2>Final Score</h2>
+        <p class="result-score" id="finalScore">0 / 5</p>
+        <p class="result-text" id="resultText">Great effort! Ready to try again?</p>
+        <button class="btn btn-secondary" id="restartButton">Restart Quiz</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
